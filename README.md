@@ -1,1 +1,1 @@
-![Diagrama do sistema](img/diagram.png)
+![Diagrama do sistema](src/img/diagram.png)
